@@ -1,0 +1,34 @@
+
+# Supress unnecessary warning
+warnings
+
+# Enable data file unzip
+zipfile
+pathlib
+
+# Data manipulation libraries
+numpy 
+pandas
+
+# Feature engineering libraries
+math
+scipy
+
+# Analysis libraries
+sklearn
+
+# Data visualisation libraries
+matplotlib
+seaborn 
+folium
+
+# calculating the geographical distance
+geopy 
+
+# Modelling
+# from lightgbm import LGBMClassifier
+xgboost
+catboost 
+
+# AE (CPU; small network, no GPU assumptions)
+tensorflow
